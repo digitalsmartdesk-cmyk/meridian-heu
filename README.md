@@ -2,6 +2,10 @@
 
 A private, pay-per-reflection web product about a person's relationship to their own future self. Five reflections at ₹99 each, bought one at a time and strictly in order; only the next one is ever shown. The product rules are in [`docs/PRODUCT_SPEC.md`](docs/PRODUCT_SPEC.md); the original handoff note is [`docs/HANDOFF_README.md`](docs/HANDOFF_README.md).
 
+## The demo on GitHub Pages
+
+`index.html` and `CNAME` at the top of the repo are the handoff demo (a copy of `reference/demo/index.html`), published as a static page by GitHub Pages. It runs entirely in the browser: any email is accepted, "Mark as paid" just advances, and a refresh resets everything. Rebuild it with `python3 reference/demo/build.py` and copy the result here. The real product below needs a Node server.
+
 ## Run it
 
 Needs Node.js 22.13 or later. There are no runtime dependencies in development (`nodemailer` is only loaded when SMTP is configured).
